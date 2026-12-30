@@ -75,11 +75,6 @@ header nav ul li a:hover {
   font-weight: 700;
 }
 
-
-main {
-
-}
-
 #about-me {
   display: flex;
   justify-content: space-around;
@@ -97,6 +92,7 @@ main {
 
 #about-me section p {
   width: 650px;
+  padding: 20px;
 }
 
 #skills {
@@ -144,9 +140,6 @@ main {
   padding: 20px 0;
 }
 
-#recommendations {
-}
-
 #quotes {
   display: flex;
   gap: 10px;
@@ -155,7 +148,7 @@ main {
 blockquote {
   width: 350px;
   height: 220px;
-  border: 1px solid black;
+  border: 1px solid var(--grey);
   border-radius: 10px;
   padding: 10px;
 }
@@ -225,11 +218,17 @@ textarea {
   padding: 10px;
   border: none;
   outline: none;
-  border: 1px solid rgb(183, 183, 183);
+  border: 1px solid var(--grey);
   border-radius: 10px;
 }
 
 input:focus, 
 textarea:focus {
   border: 1px solid var(--red);
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: var(--grey);
 }
