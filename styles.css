@@ -1,0 +1,172 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  height: 20vh;
+  background-color: rgb(187, 0, 0);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav {
+  width: 100%;
+  height: inherit;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid black;
+}
+
+header nav ul {
+  height: inherit;
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+header nav ul li a:hover {
+  font-size: 17px;
+  text-decoration: underline;
+}
+
+#logo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+}
+
+#logo p:nth-child(1) {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+
+main {
+
+}
+
+#about-me {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 50px 0;
+}
+
+#about-me img {
+  border-radius: 100%;
+}
+
+#about-me section {
+  text-align: center;
+}
+
+#about-me section p {
+  width: 650px;
+}
+
+#skills {
+  padding: 50px 0;
+}
+
+#skills section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px 0;
+}
+
+.skill-img {
+  width: 80px;
+  height: 80px;
+}
+
+#skills section div {
+  width: 350px;
+  height: 250px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  box-shadow: 0px 0px 6px black;
+}
+
+.skill-title {
+  font-weight: 600;
+  padding: 10px 0;
+  font-size: 20px;
+}
+
+#projects {
+}
+
+#projects ul {
+  padding: 10px;
+}
+
+#projects ul li {
+  padding: 20px 0;
+}
+
+#recommendations {
+}
+
+#quotes {
+  display: flex;
+  gap: 10px;
+  justify-content: space-around;
+}
+blockquote {
+  width: 350px;
+  height: 220px;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+span {
+  color: rgb(187, 0, 0);
+  font-size: 20px;
+  font-weight: 500;
+}
+
+footer {
+}
+
+footer form {
+  width: 70vw;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+footer form button {
+  background-color: white;
+  color: rgb(187, 0, 0);
+  border: 1px solid rgb(187, 0, 0);
+  width: 120px;
+  height: 40px;
+  border-radius: 5px;
+  align-self: center;
+}
+
+
+
+header,
+main,
+footer {
+  padding: 0 50px;
+}
